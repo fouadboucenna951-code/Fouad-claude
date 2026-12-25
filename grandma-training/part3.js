@@ -49,7 +49,7 @@ export default[
 [220,{set:LIVw,time:N,cam:{on:[.1,.9,.3],h:2.3},props:[...HOMEd,p('item',.7,.75,{item:'broom',y:.1,r:1.5,scale:1})],actors:[a('hero',-.1,.3,'calm','offer',20)],draw:D}],
 [221,{set:DARK,cam:{on:[0,1,0],h:2},draw:eyes([[.5,.5,1.7,0]])}],
 [222,{set:LIVw,time:N,cam:{on:[-.2,1.0,-.4],h:2.6},props:HOMEd,actors:[walk('hero',[[0,-1.2,-.3],[1.6,.1,-.9]],'calm',{pose:'sneak'})],draw:D,sfxAuto:false}],
-[223,{set:{...LIVw,winX:-1.4},time:N,cam:{on:[.9,1.1,-1],h:2.4},props:[p('shelf',1.6,-2.1),p('item',1.5,-2.0,{item:'cup',y:1.84,scale:1.3,shadow:false})],actors:[walk('hero',[[0,-.2,-.9],[.75,.7,-1.1]],'calm',{pose:'sneak'})],draw:D,sfxAuto:false}],
+[223,{set:{...LIVw,winX:-1.4},time:N,cam:{on:[.9,1.1,-1],h:2.4},props:[p('shelf',1.6,-2.1),p('item',1.5,-2.0,{item:'cup',y:1.79,scale:1.3,shadow:false})],actors:[walk('hero',[[0,-.2,-.9],[.75,.7,-1.1]],'calm',{pose:'sneak'})],draw:D,sfxAuto:false}],
 [224,{set:LIVw,time:N,cam:c('hero','medium',{yaw:-4}),props:HOMEd,actors:[a('hero',0,.3,'proud','show',10,{hold:{name:'cup',scale:1.5}})],draw:d2}],
 [225,{set:blue,cam:{on:[.02,.45,0],h:1.0,to:{h:.85}},props:[p('item',0,0,{item:'cup',y:.4,scale:2.4,shadow:false})],draw:(g,{scr,u,L})=>{const q=scr(0,.4+.281,0),r=scr(.1,.4,0).x-scr(0,.4,0).x,k=Math.min(1,u/(L*.8));g.lineCap='butt';if(k<1){g.fillStyle='#7cc4ee';g.fillRect(q.x-r*.16,-10,r*.32,q.y+10);}g.fillStyle='#7cc4ee';g.strokeStyle='#2a1260';g.lineWidth=r*.07;g.beginPath();g.ellipse(q.x,q.y,r*1.25,r*.3,0,0,7);g.fill();g.stroke();},sfx:[{name:'pour',dur:1.2}]}],
 [226,{set:LIVw,time:N,cam:{on:'hero',size:'full',follow:true,dx:.4},props:HOMEd,actors:[walk('hero',[[0,-1.6,-.2],[2.1,.0,-.2]],'calm',{pose:'offer',hold:'cupB'})],draw:D,sfxAuto:false}],

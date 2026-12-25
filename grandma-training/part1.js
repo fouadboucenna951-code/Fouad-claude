@@ -9,7 +9,7 @@ export default[
 [0,{set:LIVw,time:N,cam:c('grandma','medium',{yaw:-6,push:.12}),props:HOME,actors:[a('grandma',-.4,.3,'flat','hold',14,{hold:'cup'})]}],
 [0,{w:'trained',set:YW,time:N,cam:{on:[-.2,1.0,.5],h:2.9},props:[p('bucket',.55,.9)],actors:[a('hero',-.9,.6,'proud','carry',20,{hold:'broom'}),a('grandma',1.2,.2,'smirk','cross',-24)],fx:['snow']}],
 [0,{w:'only',set:LIVw,time:N,cam:c('hero','close',{yaw:6,push:.14}),props:HOME,actors:[a('hero',.2,.4,'flat','idle',10,{do:[[0,'idle','flat',6],[.8,'cheeks','shock',-8]]})]}],
-[1,{set:YW,time:N,cam:{on:[.35,1.35,0],h:2.2,to:{h:1.8}},props:[p('doorIn',1.3,0,{knock:1}),p('shadeHand',.55,.5,{y:.35,scale:.8})],fx:['snow'],sfx:[{name:'door-knock-hard',t:.1}]}],
+[1,{set:YW,time:N,cam:{on:[.72,1.3,0],h:2.05,to:{h:1.75}},props:[p('doorIn',1.3,0,{knock:1}),p('shadeHand',.55,.5,{y:.35,scale:.8})],fx:['snow'],sfx:[{name:'door-knock-hard',t:.1}]}],
 [2,{set:blue,cam:{on:[0,.8,0],h:1.7,to:{h:1.45}},props:[p('item',0,0,{item:'clock',hour:12,y:.8,scale:2.2,anim:'pop'})],sfx:[{name:'bed-clock',gain:.6}]}],
 [3,{set:LIVw,time:N,cam:c('hero','medium',{yaw:-10}),props:HOME,actors:[a('hero',.6,.2,'worried','idle',34,{do:[[0,'idle','worried',34],[.8,'shrug','scared',-14]]})]}],
 [4,{set:LIVw,time:N,cam:c('grandma','medium',{dx:.15}),props:HOME,actors:[a('grandma',-.2,.2,'flat','hold',10,{hold:'cup'})]}],

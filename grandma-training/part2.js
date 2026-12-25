@@ -119,7 +119,7 @@ export default[
 [184,{set:LIVw,time:N,cam:c('hero','medium',{yaw:-6}),props:HOME,actors:[a('hero',.2,.3,'angry','guard',20,{hold:'broomUp'})]}],
 [185,{set:LIVw,time:N,cam:{on:[.2,.4,.3],h:1.1,shake:.7},props:HOME,actors:[a('hero',.2,.3,'scared','guard',10,{hold:'broomUp'})]}],
 [186,{set:LIVw,time:N,cam:{on:[1.4,1.1,-1.2],h:3.0,to:{h:2.4}},props:HOME,actors:[walk('hero',[[0,-.2,.5],[1.9,1.75,-1.5]],'scared',{pose:'guard',hold:'broomUp'})]}],
-[186,{w:'hand',set:LIVw,time:N,cam:{on:[2.45,.9,-2.2],h:.95},props:[...homeWith({}),p('handBig',2.7,-1.9,{kind:'fist',r:-.45,y:.68,scale:.42})]}],
+[186,{w:'hand',set:LIVw,time:N,cam:{on:[2.84,.92,-2.2],h:.74},props:[...homeWith({}),p('handBig',2.7,-1.9,{kind:'fist',r:-.45,y:.68,scale:.42})]}],
 [187,{set:LIVw,time:N,cam:c('hero','ecu',{push:.1}),props:HOME,actors:[a('hero',1.6,-1.2,'worried','idle',0,{do:[[0,'idle','worried',20],[.6,'idle','calm',0]]})]}],
 [188,{set:'yard',time:'dream',cam:c('kid','medium',{follow:true}),actors:[walk('kid',[[0,-.6,.6],[1.4,.5,.6]],'angry',{pose:'carry',hold:'bucketFull'})]}],
 [189,{set:LIV,time:'dream',cam:{on:[.1,1.35,0],h:2.2},props:[p('stairs',0,-.35)],actors:[walk('kid',[[0,.7,.1,1.1],[1.4,-.2,.1,.6]],'think',{pose:'sneak',yaw:-40})]}],

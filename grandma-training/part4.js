@@ -20,7 +20,7 @@ export default[
 [282,{set:{name:'yard',season:'autumn'},time:'morning',cam:{on:[-2.5,2.2,-4],h:6,to:{h:5.4}},in:'fade',sfx:[{name:'rooster',gain:.5}]}],
 [283,{set:LIV,cam:{on:[0,.7,.1],h:2.2,push:.1},props:[p('sofa',0,-.35,{c:'teal',scale:1.15}),p('lamp',-1.9,-1.2)]}],
 [284,{set:LIV,cam:{on:[.2,.85,.1],h:1.9},props:[p('trunk',.75,.0,{coat:0})],actors:[a('hero',-.35,.1,'curious','think',30)]}],
-[285,{set:{name:'yard',season:'autumn'},time:'morning',cam:{on:[.4,1.1,.2],h:2.9,pitch:-12,to:{on:[1.2,1.1,-.4]}},draw:prints(16,-1.2,1.4,3.2,-1.8,.8)}],
+[285,{set:{name:'yard',season:'autumn'},time:'morning',cam:{on:[.4,.5,-.2],h:2.6,pitch:14,to:{on:[1.2,.5,-.6]}},draw:prints(16,-1.2,1.4,3.2,-1.8,.8)}],
 [285,{w:'across',set:{name:'yard',season:'autumn'},time:'morning',cam:{on:[1,1.6,-3],h:5.6,push:.06},draw:prints(26,-2.6,1.4,5.6,-5.5,.6)}],
 [285,{w:'and',dt:0,n:2,set:{name:'meadow',season:'autumn',seed:3},time:'morning',cam:{on:[0,1.6,-3],h:5,push:.1},draw:prints(30,-.3,2.2,.2,-16)}],
 [286,{set:{name:'meadow',season:'autumn',seed:3},time:'morning',cam:{on:[0,1.4,-6],h:4.6,to:{h:5.6}},actors:[{id:'lostc',path:[[0,0,-5],[3.4,.1,-9]],face:'smile',view:'back',yaw:180}],draw:both(prints(24,-.3,2.2,0,-5),(g,{W:w,H:h})=>{const r=g.createRadialGradient(w/2,h*.38,10,w/2,h*.38,h*.75);r.addColorStop(0,'rgba(255,240,190,.75)');r.addColorStop(1,'rgba(255,230,160,0)');g.fillStyle=r;g.fillRect(0,0,w,h);})}],
