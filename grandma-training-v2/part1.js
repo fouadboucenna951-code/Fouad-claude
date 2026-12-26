@@ -59,7 +59,7 @@ export default[
 [40,{w:'go',set:LIV,cam:{on:[.2,1.6,0],h:2.9},props:ST,actors:[walk('kid',[[0,-.3,.1,.6],[1.4,1.15,.1,1.42]],'tired',{}),a('grandma',-2.1,.4,'flat','pointup',30)]}],
 [41,{set:LIV,cam:{on:[-.2,.75,0],h:1.7,to:{on:[.6,1.5,0]}},props:ST}],
 [42,{set:LIV,cam:c('kid','ecu',{shake:.25}),props:ST,actors:[a('kid',.5,.1,'scared','sneak',-24,{y:1})],sfx:[{name:'door-creak',gain:.7,dur:.7}]}],
-[43,{set:'room.bedroom',time:N,cam:{on:[-1.3,.6,-1.2],h:1.9},actors:[a('kid',-.95,-1.72,'sleep',null,0,{rot:-90,y:.66,noShadow:true})],sfx:[{name:'snore',gain:.35,dur:1}]}],
+[43,{set:'room.bedroom',time:N,cam:{on:[-1.3,.6,-1.2],h:1.9,push:.1},actors:[a('kid',-.95,-1.72,'sleep',null,0,{rot:-90,y:.66,noShadow:true})],sfx:[{name:'snore',gain:.35,dur:1}]}],
 // dark
 [44,{set:KIT,time:N,cam:c('grandma','medium',{push:.1}),actors:[a('grandma',.2,.2,'smirk','show',14,{hold:{name:'lantern',scale:1.5}})]}],
 [44,{w:'lamp',set:DARK,cam:{on:[0,1,0],h:2},draw:eyes([[.36,.55,1,1],[.68,.42,1.2,-1]])}],

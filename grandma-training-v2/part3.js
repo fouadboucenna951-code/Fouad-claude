@@ -109,7 +109,7 @@ export default[
 [269,{set:LIVw,time:N,cam:c('grandma','close',{yaw:-8}),props:homeWith({},nd),actors:[a('grandma',-1.2,.1,'calm','pointup',20,{talk:true})]}],
 [270,{set:LIVw,time:N,cam:{on:[-.6,1.05,.1],h:2.0},props:homeWith({},nd),actors:[a('grandma',-1.2,.1,'sad','idle',30,{talk:true}),a('hero',0,.2,'puppy','idle',-30)]}],
 [271,{dt:-0.5,set:LIVw,time:N,cam:{on:[.1,.45,.4],h:1.2,push:.1},props:[p('bucket',0,.4,{scale:1.5})]}],
-[272,{set:LIVw,time:N,cam:{on:[0,.85,.4],h:1.1},props:[tbl(0,.4),p('loaf',0,.45,{y:.64})]}],
+[272,{set:LIVw,time:N,cam:{on:[0,.85,.4],h:1.1,push:.1},props:[tbl(0,.4),p('loaf',0,.45,{y:.64})]}],
 [273,{set:LIVw,time:N,cam:c('hero','medium',{yaw:6,push:.08}),props:homeWith({},nd),actors:[a('hero',0,.2,'curious','idle',0,{do:[[0,'idle','flat',0],[.9,'idle','shock',0]]})]}],
 [274,{set:LIVw,time:N,cam:{on:[1.6,1.1,-1.8],h:2.6,push:.12},props:homeWith({open:1},nd),actors:[a('hero',.8,-.8,'smile','offer',36),]}],
 ]
