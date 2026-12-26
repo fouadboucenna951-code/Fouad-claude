@@ -1,0 +1,53 @@
+import{p,a,c,walk,din,V,DARK,KIT,LIV,LIVw,CEL,YW,HAM,HOME,homeWith,dim,dimTo,eyes,both,hang,prints}from'./lib.js'
+const N='night',KW={...KIT,season:'winter'},nd={no:['dinner']}
+const VIL=[['rose',-4.4,-3.6],['cream',-1.5,-2.8],['mint',1.5,-3.0],['sky',4.5,-3.8]]
+const CH=[p('chair',-1.18,0),p('chair',1.18,0,{dir:-1}),p('stool',0,-.55)]
+const boy=(face,pose,yaw=0,ex={})=>a('lostc',0,-.4,face,pose,yaw,{y:.16,...ex})
+const D=(...x)=>din('hero',...x)
+const back=dim(.12)
+export default[
+[275,{...din('hero','smile','lap',34,'smile','lap',-34),set:KW,time:N,cam:{on:[0,.95,.2],h:2.2},...(()=>{const d=din('hero','smile','lap',34,'smile','lap',-34,{table:{full3:1}});return{props:d.props,actors:[...d.actors,boy('happy','idle')]};})(),sfx:[{name:'swallow',gain:.6}]}],
+[276,{set:KW,time:N,cam:{on:[.1,1.05,.2],h:1.9},props:[],actors:[boy('laugh','point',30,{at:[-.6,.2],y:0}),a('baker',.6,.2,'curious','idle',-20)],sfx:[{name:'laugh-woman',gain:.35,dur:1}]}],
+[277,{set:KW,time:N,cam:c('postman','medium',{yaw:-6}),actors:[a('postman',0,.2,'happy','pointup',10)]}],
+[277,{w:'terrible',set:KW,time:N,cam:c('grandma','close',{yaw:6}),actors:[a('grandma',.6,.2,'flat','facepalm',-10)]}],
+[277,{w:'everyone',set:KW,time:N,cam:{on:[0,1.05,.1],h:2.5},props:[],actors:[a('vil2',-1.7,-.2,'laugh','idle',14),a('man',-.95,.0,'laugh','idle',10),a('lostc',-.3,.4,'laugh','cheer',0),a('hero',.35,.1,'laugh','hips',-6),a('baker',1.1,.0,'laugh','idle',-14),a('grandma',1.8,-.1,'laugh','idle',-20)],sfx:[{name:'laugh-man',gain:.5,dur:1.6}]}],
+[278,{set:HAM,time:N,cam:{on:[0,1.6,-3],h:5.2,to:{h:4.8}},props:VIL.map(([c,x,z],i)=>p('vh',x,z,{c,scale:1.5,...(i>1?{off:0}:{})}))}],
+[278,{w:'all',set:HAM,time:N,cam:{on:[0,1.5,-3],h:5,yaw:8,to:{yaw:-6}},props:[-7.2,-4.8,-2.4,0,2.4,4.8,7.2].map((x,i)=>p('vh',x,-3-(i%2),{c:['rose','cream','mint','sky'][i%4],scale:1.25}))}],
+[279,{set:LIVw,time:N,cam:{on:[0,.85,.2],h:2.4,push:.1},props:[p('sofa',0,-.35,{c:'teal',scale:1.15}),p('lamp',-1.9,-1.2)],actors:[a('grandma',-.35,.05,'calm','lap',0,{sit:1}),a('lostc',.42,.1,'tired','lap',-8,{sit:1,y:.12})]}],
+[279,{w:'his',set:LIVw,time:N,cam:{on:[0,.98,.2],h:1.25,push:.08},props:[p('sofa',0,-.35,{c:'teal',scale:1.15})],actors:[a('grandma',-.35,.05,'calm','lap',6,{sit:1}),a('lostc',.3,.12,'sleep','lap',-8,{sit:1,y:.12,rot:-14})]}],
+[280,{set:LIVw,time:N,cam:c('grandma','close',{push:.08,dx:.12}),props:[p('sofa',0,-.35,{c:'teal',scale:1.15})],actors:[a('grandma',-.35,.05,'puppy','lap',14,{sit:1,pitch:.2})]}],
+[281,{set:LIVw,time:N,cam:{on:[0,1.05,0],h:2.9,to:{h:3.3}},props:[p('sofa',0,-.35,{c:'teal',scale:1.15}),p('lamp',-1.9,-1.2),p('item',1.35,-2.4,{item:'clock',hour:4.2,y:2.35,scale:1.25,shadow:false})],actors:[a('grandma',-.35,.05,'sleep','lap',6,{sit:1}),a('lostc',.3,.12,'sleep','lap',-8,{sit:1,y:.12,rot:-14})],out:'fade'}],
+[282,{set:{name:'yard',season:'autumn'},time:'morning',cam:{on:[-2.5,2.2,-4],h:6,to:{h:5.4}},in:'fade',sfx:[{name:'rooster',gain:.5}]}],
+[283,{set:LIV,cam:{on:[0,.7,.1],h:2.2,push:.1},props:[p('sofa',0,-.35,{c:'teal',scale:1.15}),p('lamp',-1.9,-1.2)]}],
+[284,{set:LIV,cam:{on:[.2,.85,.1],h:1.9},props:[p('trunk',.75,.0,{coat:0})],actors:[a('hero',-.35,.1,'curious','think',30)]}],
+[285,{set:{name:'yard',season:'autumn'},time:'morning',cam:{on:[.4,.5,-.2],h:2.6,pitch:14,to:{on:[1.2,.5,-.6]}},draw:prints(16,-1.2,1.4,3.2,-1.8,.8)}],
+[285,{w:'across',set:{name:'yard',season:'autumn'},time:'morning',cam:{on:[1,1.6,-3],h:5.6,push:.06},draw:prints(26,-2.6,1.4,5.6,-5.5,.6)}],
+[285,{w:'and',dt:0,n:2,set:{name:'meadow',season:'autumn',seed:3},time:'morning',cam:{on:[0,1.6,-3],h:5,push:.1},draw:prints(30,-.3,2.2,.2,-16)}],
+[286,{set:{name:'meadow',season:'autumn',seed:3},time:'morning',cam:{on:[0,1.4,-6],h:4.6,to:{h:5.6}},actors:[{id:'lostc',path:[[0,0,-5],[3.4,.1,-9]],face:'smile',view:'back',yaw:180}],draw:both(prints(24,-.3,2.2,0,-5),(g,{W:w,H:h})=>{const r=g.createRadialGradient(w/2,h*.38,10,w/2,h*.38,h*.75);r.addColorStop(0,'rgba(255,240,190,.75)');r.addColorStop(1,'rgba(255,230,160,0)');g.fillStyle=r;g.fillRect(0,0,w,h);})}],
+[287,{set:{name:'yard',season:'autumn'},time:'morning',cam:c('grandma','medium',{yaw:-6,push:.12}),actors:[a('grandma',0,.4,'puppy','idle',20)],fx:['leaves']}],
+[288,{set:KIT,cam:{on:[.1,1.0,.2],h:2.1},props:[p('dinner',0,.5,{w:760,full:0,plates:2})],actors:[a('grandma',0,-.2,'calm','offer',10,{hold:'plateH'})]}],
+[289,{...D('smile','lap',30,'calm','lap',-34),cam:{on:[-.6,.95,.2],h:1.9}}],
+[290,{...D('flat','lap',34,'calm','lap',-34),cam:{on:[-.9,1.1,.1],h:1.2}}],
+[291,{...D('curious','lap',30,'calm','lap',-34),cam:{on:[-1.05,1.15,.1],h:.72,push:.1}}],
+[292,{set:KIT,cam:{on:[-1.1,.66,.4],h:.8},props:[...CH,p('dinner',0,.32,{w:760})]}],
+[293,{set:KIT,cam:{on:[1.1,.66,.4],h:.8},props:[...CH,p('dinner',0,.32,{w:760})]}],
+[294,{set:KIT,cam:{on:[0,.66,.4],h:.62,to:{h:.5}},props:[...CH,p('dinner',0,.32,{w:760})]}],
+[295,{...D('worried','point',34,'calm','lap',-34,{k:{talk:[[0.02,0.61]]}}),cam:{on:[0,1.0,.1],h:2.1}}],
+[296,{...D('curious','lap',30,'calm','lap',-34,{k:{talk:true}}),cam:{on:[-.95,1.15,.1],h:1.05}}],
+[297,{...D('worried','lap',30,'calm','lap',-34,{k:{talk:true}}),cam:{on:[-.5,.85,.2],h:1.5}}],
+[298,{...D('flat','lap',34,'smile','show',-30,{g:{hold:'bowlH'}}),cam:{on:[.8,1.0,.1],h:1.5},sfx:[{name:'pour',dur:.9}]}],
+[299,{...D('flat','lap',34,'smirk','lap',-14,{g:{talk:[[0.02,0.49]]}}),cam:{on:[1.05,1.2,.1],h:.75}}],
+[300,{...D('scared','lap',0,'calm','lap',-34),cam:{on:[-1.0,1.15,.1],h:.66,push:.12}}],
+[301,{...D('scared','lap',0,'flat','lap',-34),cam:{on:[0,1.0,.1],h:2.3,shake:.25},sfx:[{name:'door-knock-hard',dur:.4,gain:.35}]}],
+[302,{set:KIT,cam:{on:[0,.66,.4],h:.62,shake:.4},props:[...CH,p('dinner',0,.32,{w:760})],sfx:[{name:'door-knock-hard',dur:.4,gain:.35}]}],
+[303,{...D('shock','up',0,'flat','lap',-34),cam:{on:[-1.0,1.2,.1],h:1.1,shake:.4},sfx:[{name:'door-knock-hard',dur:.4,gain:.35}]}],
+[304,{set:LIV,cam:{on:[1.5,1.1,-1.4],h:2.5},props:homeWith({},nd),actors:[a('hero',.5,-.4,'worried','idle',34)]}],
+[305,{set:LIV,cam:{on:[2.5,1.05,-2.2],h:1.7,push:.06},props:homeWith({},nd)}],
+[306,{set:LIV,cam:{on:[.1,.2,.4],h:1.1,shake:.2},props:homeWith({},nd),actors:[a('hero',0,.3,'scared','idle',0)]}],
+[307,{set:CEL,time:N,cam:{on:[.4,1.4,-1],h:3.2,push:.12},props:[p('box',-1.7,-1.5),p('bucket',-.9,-1.2),p('item',1.9,-2.5,{item:'torch',shadow:false,y:1.6,scale:1.2})]}],
+[308,{set:CEL,time:N,cam:{on:[.2,1.2,-2.5],h:2.2,to:{h:1.3},shake:.25},props:[p('item',1.1,-2.5,{item:'torch',shadow:false,y:1.5,scale:1.2})],draw:back}],
+[309,{...D('scared','lap',34,'smirk','hold',-30,{g:{hold:'cup'}}),cam:{on:[.95,1.1,.1],h:1.2}}],
+[309,{w:'smiles',dt:-.4,...D('scared','lap',34,'smirk','hold',-8,{g:{hold:'cup'}}),cam:{on:[1.05,1.22,.1],h:.62,push:.1}}],
+[310,{...D('scared','cheeks',30,'smirk','hold',-26,{g:{hold:'cup',talk:[[0.02,0.61]]}}),cam:{on:[0,1.0,.1],h:2.1}}],
+[311,{...D('scared','lap',30,'smirk','sip',-10,{g:{hold:'cup'}}),cam:{on:[1.05,1.15,.1],h:.95,push:.12},out:'fade'}],
+]

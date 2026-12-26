@@ -1,4 +1,5 @@
-grandma-training/voice.wav
-grandma-training/sfx.wav
-grandma-training/final*.mp4
-grandma-training/shots/
+grandma-training*/voice.wav
+grandma-training*/sfx.wav
+grandma-training*/final*.mp4
+grandma-training*/shots*/
+grandma-training*/.v16.wav
