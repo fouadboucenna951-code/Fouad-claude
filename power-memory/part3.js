@@ -11,7 +11,7 @@ const COTS=[['cot_front',-5.6,-17],['cot_q',6.2,-18]].map(([n,x,z])=>p('cottage'
 export default[
 v(166,KT,{on:[.15,1.05,.1],h:2.1},[a('mum',.55,.05,'curious','lap',-20,{sit:'front',do:[[0,'lap','curious',-20],[.6,'lap','worried',30]]}),a('you',-.3,.05,'shock','ear',10,{sit:'front'})],[p('chair',.55,-.15),p('chair',-.3,-.15)],{draw:rings(.36,.42,-1)}),
 v(167,KT,c('you','close',{yaw:-5,push:.08}),[a('you',-.3,.05,'worried','ear',-10)],[],{draw:rings(.6,.44,1)}),
-v(167,VALB,{on:[0,5.6,-22],h:26,to:{on:[0,4.4,-26],h:11},ease:'io'},[],[DAM({k:0})],{w:'high',dt:-.1}),
+v(167,VALB,{on:[0,6.6,-26],h:12,to:{on:[0,4.6,-26],h:8.5},ease:'io'},[],[DAM({k:0})],{w:'high',dt:-.1}),
 v(168,DARK,{on:[-.3,.3,0],h:1.5},[],[p('crackP',0,0,{a:3,b:3,shadow:false,x:0,dur:9})]),
 v(169,DARK,{on:[0,.05,0],h:1.6,push:.08,shake:.9,shakeFor:.35},[],[p('crackP',0,0,{a:5,b:9,dur:.45,shadow:false})],{sfx:[x('window-break',.35,.02,.45)]}),
 v(170,VALB,{on:[0,3.7,-30],h:8.4,push:.06},[],[DAM({k:.12})]),

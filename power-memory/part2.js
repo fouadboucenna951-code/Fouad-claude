@@ -42,7 +42,7 @@ v(100,R,c('mum','close',{yaw:-6,push:.1}),[a('mum',1.2,0,'sad','idle',-10)],[],S
 // Thursday: animals
 v(101,BD,{on:[.15,1.0,-.2],h:2.3},[a('you',-.05,-.3,'tired','up',0,{do:[[0,'up','tired',0],[1.6,'idle','curious',30]]})],[p('cat',.42,-.1,{dir:-1,look:0})],{sfx:[x('rooster',.3,0,1.2)]}),
 v(101,BD,{on:[.42,.4,-.1],h:.92,push:.08},[],[p('cat',.42,-.1,{dis:1,talk:[[0,1.7]]})],{w:"You're"}),
-v(101,BD,{on:[.4,.24,-.1],h:.85,push:.08},[a('you',.05,-.05,'flat','idle',0)],[p('cat',.72,-.1,{dir:-1})],{w:'tail',dt:.25}),
+v(101,BD,{on:[.33,.2,-.1],h:.72,push:.08},[a('you',.05,-.05,'flat','idle',0)],[p('cat',.53,-.1,{dir:-1})],{w:'tail',dt:.25}),
 v(102,BD,c('you','close',{yaw:5}),[a('you',-.05,-.3,'shock','cheeks',20,{do:[[0,'idle','shock',20],[.6,'cheeks','happy',14]]})],[]),
 v(103,ME,{on:[.2,1.35,0],h:2.7},[a('you',-1.3,.2,'happy','idle',30)],[p('cow',.35,-.2,{scale:.9}),p('bubble',.55,-.1,{y:1.75,shadow:false,pic:'grass',pop:.15,scale:.85})]),
 v(103,ME,{on:[0,1,.1],h:2.2,yaw:8},[a('you',1.15,.1,'flat','idle',-30)],[p('cat',-1.0,.2,{}),p('bubble',-.8,.3,{y:.95,shadow:false,pic:'fish',scale:.7}),p('duck',.1,.2,{}),p('bubble',.4,.3,{y:.85,shadow:false,pic:'corn',pop:.4,scale:.7})],{w:'animals'}),
