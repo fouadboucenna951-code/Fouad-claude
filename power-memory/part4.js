@@ -5,7 +5,7 @@ const T2=(...q)=>TB(ON('toastP',-.05),...q),TEA=ON('item',.75,{item:'tea',y:.78}
 const CEILK=p('ceilP',0,-.6,{y:3.0,shadow:false}),PEN=(o={})=>p('pend',.25,-.35,{y:2.06,shadow:false,L:450,...o});
 const FL=(face,pose='grab',yaw=0,ex={})=>a('mum',.02,-.4,face,pose,yaw,{y:1.46,noShadow:true,rot:-6,...ex});
 const VD={...DM,draw:vig(.35)},FIN={...N,draw:vig(.35)};
-const TT=TB(ON('toaster',.35,{scale:.95}));
+const TT=TB(ON('toaster',.35,{scale:.68}));
 export default[
 // Sunday
 v(247,SOF,{on:[-1.6,1.0,-1.7],h:2.1,push:.08},[lying('sleep',{do:[[0,null,'sleep'],[1.7,null,'curious']]})],SOFA,{sfx:[x('rooster',.3,.2,1.4)]}),
@@ -112,11 +112,11 @@ v(316,KT,{on:[.05,2.2,-.4],h:1.9},[FL('worried','grab',-14)],[CEILK,PEN()],{w:'c
 v(316,KT,{on:[.12,2.65,-.4],h:1.15},[FL('scared','grab',10)],[CEILK,PEN()],{w:'holding',dt:-.15}),
 v(317,KT,{on:[.0,2.5,-.4],h:1.05},[FL('smile','grab',-10,{talk:[[0,.6]],do:[[0,'grab','smile',-10]]})],[CEILK,PEN()]),
 v(317,KT,{on:[-.1,1.7,-.1],h:3.2},[FL('smile','grab',-24),a('you',-.9,.1,'sad','idle',26,{pitch:-.35})],[CEILK,PEN({swing:1})],{w:'she',dt:-.1}),
-v(318,KT,{on:[.0,2.52,-.4],h:.8,push:.08},[FL('curious','grab',-14,{talk:true})],[CEILK,PEN()]),
+v(318,KT,{on:[.0,2.5,-.4],h:1.0,push:.08},[FL('curious','grab',-14,{talk:true})],[CEILK,PEN()]),
 v(319,KT,c('you','ecu',{push:.1}),[a('you',-.9,.1,'puppy','idle',12,{pitch:-.3,do:[[0,'idle','cry',12]]})],[]),
 v(320,KT,c('you','medium',{yaw:5}),[a('you',-.6,.1,'smile','showE',10,{hold:'blueH'})],[]),
-v(321,KT,{on:[.15,1.05,.2],h:2.0},[a('you',-.45,.05,'smile','giveH',24,{hold:{name:'toastH',b:0},do:[[0,'giveH','smile',24,0],[1.0,'lap','smile',24]]})],TB(ON('toaster',.35,{scale:.95}),ON('blueB',-.9,{scale:.5}))),
-v(321,KT,{on:[.35,.98,.46],h:1.0,push:.12},[],TB(ON('toaster',.35,{scale:.95,burn:1.6,smoke:1})),{w:'leave',dt:-.1}),
-v(321,KT,{on:[.1,1.75,0],h:3.1},[a('you',-.55,.05,'calm','lap',20),FL('curious','grab',-8)],[CEILK,PEN(),...TB(ON('toaster',.35,{scale:.95,b:1,smoke:1}))],{w:'until',dt:.2,sfx:[x('can-open',.3,.5,.3)]}),
-v(322,KT,c('you','close',{push:.1}),[a('you',-.55,.05,'smile','idle',0,{pitch:-.12,talk:[[0,.6]]})],[],{out:'fade'}),
+v(321,KT,{on:[.15,1.05,.2],h:2.0},[a('you',-.45,.05,'smile','giveH',24,{hold:{name:'toastH',b:0},do:[[0,'giveH','smile',24,0],[1.0,'lap','smile',24]]})],TB(ON('toaster',.35,{scale:.68}),ON('blueB',-.9,{scale:.5}))),
+v(321,KT,{on:[.35,.98,.46],h:1.0,push:.12},[],TB(ON('toaster',.35,{scale:.68,burn:1.6,smoke:1})),{w:'leave',dt:-.1}),
+v(321,KT,{on:[.1,1.75,0],h:3.1},[a('you',-.55,.05,'calm','lap',20),FL('curious','grab',-8)],[CEILK,PEN(),...TB(ON('toaster',.35,{scale:.68,b:1,smoke:1}))],{w:'until',dt:.2,sfx:[x('can-open',.3,.5,.3)]}),
+v(322,KT,c('you','close',{push:.1}),[a('you',-.55,.05,'puppy','idle',0,{pitch:-.12,talk:[[0,.6]]})],[],{out:'fade'}),
 ]

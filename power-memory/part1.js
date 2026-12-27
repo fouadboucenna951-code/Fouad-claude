@@ -17,7 +17,7 @@ v(2,ME,{on:[.15,.75,.2],h:1.3,push:.1},[a('you',0,.2,'worried','showE',28,{hold:
 v(2,ME,{on:[-.2,1.35,-.8],h:3.7},[...crowd,walk('kidA',[[0,.2,-.7],[1.6,2.3,-.7]],'happy',{hold:'eggS',pose:'showE'}),walk('you',[[0,-1.9,.2],[2.4,.5,.2]],'worried',{hold:'eggS',pose:'showE'}),walk('kidB',[[0,-.2,-.3],[1.6,1.9,-.3]],'smile',{hold:'eggS',pose:'showE'})],RACE,{w:'whole',dt:-.25}),
 v(2,ME,{on:[-1.9,1.2,-2.2],h:1.9,push:.1},crowd,[],{w:'watching'}),
 v(3,ME,{on:[0,.18,.2],h:1.1,push:.15},[],[p('eggG',0,.2)],{sfx:[x('water-drop',.5)]}),
-v(4,ME,{on:[.5,1.15,-.3],h:3},[a('kidA',1.4,-.6,'laugh','cheer',-8),a('kidB',2.2,-.8,'happy','cheer',-10),a('kidC',.7,-.9,'happy','peace',0),a('you',-1.1,.3,'sad','idle',24,{hold:'eggS',lean:5})],[p('finish',1.5,-1.6,{scale:.95})]),
+v(4,ME,{on:[.5,1.15,-.3],h:3},[a('kidA',1.4,-.6,'laugh','cheer',-8),a('kidB',2.2,-.8,'happy','cheer',-10),a('kidC',.7,-.9,'happy','peace',0),a('you',-1.1,.3,'sad','idle',24,{lean:5})],[p('finish',1.5,-1.6,{scale:.95})]),
 v(5,ME,{on:[.05,.75,.2],h:1.65,push:.1},[],[p('goat',0,.2,{smug:1})]),
 v(6,R,{on:[0,1.05,0],h:2.7},[walk('mum',[[0,-1.3,-.1],[2.2,1,-.1]],'smile',{talk:[[0,1.25]]}),walk('you',[[0,-.4,.35],[2.2,1.9,.35]],'sad')],[],SU),
 v(6,R,{on:[0,1.35,0],h:3.7,yaw:-14},[walk('mum',[[0,-.4,0],[1.8,1.2,0]],'calm'),walk('you',[[0,.45,.4],[1.8,2.05,.4]],'sad')],[],{...SU,w:'on',dt:-.1}),
