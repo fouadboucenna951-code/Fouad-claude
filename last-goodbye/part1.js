@@ -61,7 +61,7 @@ s(43,SHOP,{on:[.1,.95,.5],h:1.8},[a('you',-.6,.9,'smile','plead',30),a('baker',.
 s(44,SHOP,c('you','medium',{yaw:6}),[a('you',-.6,.9,'worried','shrug',20,{hold:'bun'})]),
 s(44,SHOP,c('you','close',{yaw:-6}),[a('you',-.6,.9,'happy','shoulder',24,{do:[[0,'plead','puppy',24],[1.1,'thumb','happy',24]]})],{w:'promise'}),
 s(45,SHOP,{on:[.2,.75,.8],h:1.3,push:.1},[a('you',-.55,.75,'smile','offer',30,{hold:{name:'watchH'}})],{props:[CT(.6,.9)]}),
-s(45,SHOP,{on:[.6,.8,.9],h:.8},[],{w:'so',props:[CT(.6,.9),p('watch',.6,.92,{y:.7,scale:.7,shadow:false})],sfx:[{name:'bed-clock',gain:.5}]}),
+s(45,SHOP,{on:[.6,.8,.9],h:.8,push:.15},[],{w:'so',props:[CT(.6,.9),p('watch',.6,.92,{y:.7,scale:.7,shadow:false})],sfx:[{name:'bed-clock',gain:.5}]}),
 s(46,SHOP,c('baker','close',{push:.1}),[a('baker',.7,0,'smile','thumb',-14,{num:[[0,'899'],[.8,'912']]})],{props:[CT(.6)]}),
 s(47,Y,c('you','medium',{yaw:-4}),[a('you',0,.5,'happy','eat',10,{hold:'bun'})]),
 s(48,Y,c('you','ecu',{push:.15}),[a('you',0,.5,'flat','idle',0,{do:[[0,'idle','happy',10],[1.2,'idle','think',0]]})]),

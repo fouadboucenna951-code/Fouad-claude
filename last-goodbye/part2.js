@@ -23,7 +23,7 @@ s(100,BED,c('you','medium',{push:.1}),[a('you',0,-.4,'curious','think',0,{do:[[0
 s(101,BLUE,{on:[0,1,0],h:2.2},[a('sam',.8,0,'curious','idle',-20,{num:'1'}),{id:'you',face:'evil',path:[[0,-.8,0],[1.2,-3.4,0]]}]),
 s(101,BLUE,c('sam','close',{yaw:-5}),[a('sam',.8,0,'flat','idle',-10,{num:'1'})],{w:'reach'}),
 s(102,BED,c('you','close',{push:.1}),[a('you',0,-.4,'proud','thumb',10)]),
-s(103,BED,{on:[-.1,.95,-.5],h:2.3},[a('you',0,-.4,'evil','hips',10)]),
+s(103,BED,{on:[-.1,.95,-.5],h:2.3,push:.12},[a('you',0,-.4,'evil','hips',10)]),
 s(103,BED,c('you','ecu',{push:.1}),[a('you',0,-.4,'proud','idle',0,{do:[[0,'idle','proud',0],[1,'idle','worried',0]]})],{w:'rest'}),
 // hiding
 s(104,Y,{on:[-5.4,1.0,-3],h:2.4},[a('sam',-5,-3.6,'happy','bang',180,{num:'1'})],{sfx:[{name:'door-knock',gain:.7}]}),
@@ -35,7 +35,7 @@ s(109,CL,{on:[0,1,.2],h:2.2},[a('you',-.8,.4,'puppy','plead',30,{talk:true}),a('
 s(110,CL,c('teacher','close'),[a('teacher',.8,0,'flat','pointup',-14,{talk:true})]),
 s(111,CL,{on:[-1,.95,-1],h:2.4,push:.1},[a('teacher',.3,-.4,'tired','facepalm',-30)],{props:[CB]}),
 s(111,DARK,c('you','close'),[a('you',0,0,'proud','write',0,{hold:'pen'})],{w:'maths',dt:.25}),
-s(112,Y,{on:[0,1,0],h:2.6},[a('you',.4,-.6,'evil','sneak',-20)],{props:[p('tree',0,.1,{scale:.8})]}),
+s(112,Y,{on:[0,1,0],h:2.6,push:.12},[a('you',.4,-.6,'evil','sneak',-20)],{props:[p('tree',0,.1,{scale:.8})]}),
 s(112,ME,{on:[.1,.85,0],h:2.2},[a('you',.1,-.5,'evil','up',0)],{w:'tree',dt:.45,props:[p('cow',0,0)],sfx:[{name:'cow',dur:1.5,gain:.5}]}),
 s(112,ME,{on:[0,.8,0],h:2},[a('you',0,-.2,'evil','idle',0)],{w:'very',dt:-.2,props:[p('sign',0,.1,{scale:.55,w:240})]}),
 s(113,R,{on:[0,.9,.3],h:2.6},[a('sam',1.6,-1.2,'flat','cross',-20,{num:'1'}),{id:'you',face:'flat',path:[[0,-2.6,.4],[3.4,1,.4]]}],{props:[{name:'bush',path:[[0,-2.6,.5,.3],[3.4,1,.5,.3]],scale:.85}],fx:[]}),
