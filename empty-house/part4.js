@@ -81,7 +81,7 @@ pr(296,{on:[0,1.15,-.3],h:3.2},[...CR(-1,['g4','g5','duck','g6','g7'],'laugh','d
 hi(296,{on:[.3,2.2,-6.6],h:4.6,push:.1},[],[HOUSE({lit:1,open:1,wob:5})],{w:'heard',dt:-.1}),
 hl(297,{on:[.3,1.5,-1.8],h:3,push:.1},[a('you',1.4,-1.2,'curious','ear',-20)],{hooks:{coats:[],mine:0},...OP}),
 hi(297,{on:[.3,2.4,-6.6],h:5.6},[],[HOUSE({lit:1,open:1,lean:.05})],{w:'stops',dt:-.3}),
-hi(298,{on:[.3,2.9,-6.8],h:4.6},[],[p('houseT',.3,-7,{lit:1,shadow:false,open:1,straight:1})]),
+hi(298,{on:[.3,2.9,-6.8],h:5.2,to:{on:[.3,3.1,-6.8],h:4}},[],[p('houseT',.3,-7,{lit:1,breathe:1,shadow:false,open:1,straight:1})]),
 pr(299,{on:[-.9,1.15,-.4],h:1.9},[a('g5',-.9,-.6,'shock','point',-30,{talk:[[1.3,2.2]]}),a('g6',.1,-.9,'curious','idle',-24)]),
 rm(300,win2(2.2,.2),[],{win:{dawn:2,dur:2.2,moon:0},h:12.5}),
 rm(300,{on:[-2.15,1.15,-2.4],h:.95,push:.1},[],{win:{dawn:1,moon:0},h:12.5},{w:'gold',dt:-.3}),

@@ -69,7 +69,7 @@ hi(198,{on:[0,1.3,0],h:3},[walk('wet',[[0,-1.9,.3],[1.5,1.9,.3]],'smile')],TREE)
 hi(199,{on:[0,.9,0],h:2.1},[walk('wet',[[0,-1.6,.3],[1.6,1.7,.3]],'think')],[p('gate',-.1,-.6)]),
 hi(200,{on:[0,1.4,0],h:3.3},[walk('wet',[[0,-2,.3],[1.9,1.4,.3]],'worried')],TREE),
 hi(201,{on:[.1,1,.2],h:1.4},[a('wet',.1,.2,'worried','hips',-20,{do:[[0,'hips','tired',0],[.7,'idle','worried',-26]]})]),
-vd(202,BLUE,{on:[0,1.32,0],h:3},[],[p('pathMap',0,0,{shadow:false,dur:5})]),
+vd(202,BLUE,{on:[0,1.32,0],h:3.2,to:{on:[.35,1.2,0],h:2.3}},[],[p('pathMap',0,0,{shadow:false,dur:5})]),
 vd(202,BLUE,{on:[0,1.35,0],h:1.5},[],[p('pathMap',0,0,{shadow:false,dur:2.4,back:1})],{w:'straight',dt:-.2}),
 hi(203,{on:[-1,1.2,-2],h:3.4,to:{on:[1,1.2,-2]}},[],[]),
 hi(204,{on:[.3,2.6,-6],h:6.5,push:.15},[a('wet',-.9,-3.4,'flat','idle',180)],[HOUSE({lit:1})]),
