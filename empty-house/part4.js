@@ -58,7 +58,7 @@ rm(282,{on:[.45,2.1,-2.4],h:1.15,push:.12},[],{...OF,clk:{run:[12.002,12.0167,.7
 hi(283,{on:[.3,2.4,-6],h:6},[],[HOUSE({breathe:1,lit:1,lean:.05})],{sfx:[x('bed-wind',.4)]}),
 hl(284,{on:[1.6,1.05,-1.2],h:1.4},[a('you',1.5,-1.2,'curious','idle',-30)],OP),
 hl(285,{on:[-1.9,1.2,-2.4],h:1.9,push:.1},[],OP),
-hl(286,{on:[-2.7,1.1,-1.9],h:1.8},[a('you',-2.35,-1.6,'calm','showE',-10,{hold:{name:'coatH',i:0,k:.72}})],{hooks:{coats:[1,2,3,4,5,6]},...OP}),
+hl(286,{on:[-2.7,1.1,-1.9],h:1.8},[a('you',-2.35,-1.6,'calm','showB',10,{hold:{name:'coatH',i:0,k:.72}})],{hooks:{coats:[1,2,3,4,5,6]},...OP}),
 hl(286,{on:[2,1,-1.7],h:2.2},[a('you',1.75,-1.5,'proud','give',34),a('wet',1.15,-1.2,'curious','idle',30)],{hooks:{coats:[1,2,3,4,5,6]},...OP},{w:'hold',dt:-.1}),
 ot(286,{on:[0,1.05,-.7],h:1.5},[a('you',0,-.7,'worried','up',0)],{open:1},{w:'shout',dt:-.2}),
 ot(286,{on:[0,1.12,-.7],h:.8,push:.12},[a('you',0,-.7,'worried','shoutP',0,{talk:true})],{open:1},{w:'is',dt:-.1}),

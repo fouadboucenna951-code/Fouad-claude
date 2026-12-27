@@ -99,7 +99,7 @@ hl(152,{on:[-2.28,1.28,-2.42],h:.4,push:.12},[],{},{w:'duck',dt:-.1}),
 hl(153,{on:[-2.6,1.2,-2.3],h:1.3,to:{on:[-1.2,1.2,-2.3]},ease:'lin'},[],{hooks:{mine:0}}),
 vd(154,DARK,{on:[0,.55,0],h:1.2,push:.12},[],[p('drawerP',0,0,{shadow:false})]),
 vd(155,BLUE,{on:[0,.95,0],h:2.4,push:.1},['baker','postman','duck','g4','g5','g6','g7'].map((g,i)=>a(g,-1.8+i*.6,-(i%2)*.5,'smile','idle',0))),
-vd(155,BLUE,{on:[0,.95,0],h:2.4,push:.1},['baker','postman','duck','g4','g5','g6','g7'].map((g,i)=>a(g,-1.8+i*.6,-(i%2)*.5,'sad','idle',0,{alpha:.45})),[],{w:'one',dt:-.15}),
+vd(155,BLUE,{on:[0,1.25,0],h:3.4,push:.1},['baker','postman','duck','g4','g5','g6','g7'].map((g,i)=>a(g,-1.8+i*.6,-(i%2)*.5,'sad','idle',0,{alpha:.45})),[],{w:'one',dt:-.15}),
 hl(156,c('you','medium',{yaw:5}),[a('you',-.45,-1.4,'worried','cheeks',0)]),
 hl(157,{on:[-1.2,1.15,-1.6],h:2.8,push:.12},[a('you',-.2,-1.2,'scared','idle',-30)],{},{draw:dim(.3)}),
 ]
