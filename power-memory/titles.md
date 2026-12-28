@@ -15,7 +15,7 @@
 
 What if you got a new superpower every day, but each one erased a memory? You can fly by Monday. By Friday, you won't know who is crying in your kitchen.
 
-This animated what if story asks what superpowers would really cost you. You'll try flying, invisibility, super strength and talking to animals. If you've ever wondered what would happen if you woke up with superpowers, or you love an emotional animated story about a mom, stay for the ending.
+This what if animation is a superpower story with a price. You'll try flying, invisibility, super strength and talking to animals. If you've ever asked yourself what if you had superpowers in real life, or you love an emotional animated story about a mom, stay for the ending.
 
 0:00 The Wish Machine
 0:50 Flying Power
@@ -31,4 +31,8 @@ This animated what if story asks what superpowers would really cost you. You'll 
 Which power would you keep, and which memory would you never trade? Tell me in the comments.
 Like this video if the burnt toast got you, and subscribe for your next what if story.
 
-#whatif #superpowers #animatedstory
+#whatif #superpowers #animatedstory #animation
+
+# Tags
+
+what if, what if animation, animated story, superpowers, superpower story, what if you had superpowers, new superpower every day, what if stories, what if scenarios, superpower animation, story animation, funny animation, emotional animated story, what if you could fly, super strength, invisibility, talking to animals, lost memory story
