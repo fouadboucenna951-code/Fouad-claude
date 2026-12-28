@@ -1,5 +1,5 @@
 // joke number seven; growing up; the village; seventeen
-import{v,p,a,c,x,walk,KD,TB,ON,BW,FRONT,OUT,D,vig,dim,both,doorway,KT,BD,LV,LVB,CL,Y,R,ME,FD,FO,HILL,DARK,BLUE,WARM,MINT,PINK,GOLD,SKY,N,SU,DM}from'./lib.js'
+import{v,p,a,c,x,walk,KD,TB,ON,BW,FRONT,OUT,D,vig,dim,both,doorway,KT,BD,LV,LVB,CL,CLW,Y,R,ME,FD,FO,HILL,DARK,BLUE,WARM,MINT,PINK,GOLD,SKY,N,SU,DM}from'./lib.js'
 const CK=(o={})=>TB(ON('cakeB',0,{scale:.7,...o})),dd=(f,po='tableH',y=-20,ex={})=>a('dad',.78,0,f,po,y,ex),glow=vig(.45),J={time:'dream'};
 const bday=(id,f,po='idle',ex={})=>KD(id,-.75,f,po,22,ex);
 export default[
@@ -46,8 +46,8 @@ v(97,R,c('k15','close',{yaw:5,push:.08}),[a('k15',.4,.2,'think','think',14)],[],
 v(98,'street',{on:[0,1.15,0],h:2.7},[a('vil',-1.3,-.2,'flat','idle',20),a('fishW',1.25,-.2,'flat','carry',-20),a('k15',0,.3,'worried','idle',0)],[]),
 v(99,CL,{on:[0,1.15,-.3],h:2.5},[a('k15',-.8,.1,'flat','up',20),a('teacher',.75,-.6,'calm','up',-10,{hold:'chalkH'})],[]),
 v(100,CL,c('teacher','medium',{yaw:5}),[a('teacher',.5,-.6,'shock','cheeks',-10)],[{name:'chalk',scale:.9,shadow:false,path:[[0,.95,-.4,1.1],[.5,1.0,-.4,.05]],spin:3}]),
-v(101,CL,{on:[.2,1.4,-1.8],h:2.9},[a('teacher',1.0,-1.5,'worried','pull',-30)],[p('curt',-.25,-2.4,{shadow:false,k:0})],{sfx:[x('door-close',.4,.5)]}),
-v(101,CL,{on:[.1,1.4,-1.8],h:2.7},[a('teacher',1.0,-1.5,'scared','pull',-30)],[p('curt',-.25,-2.4,{shadow:false,at:.2})],{w:'curtains',dt:-.65}),
+v(101,CLW,{on:[.2,1.4,-1.8],h:2.9},[a('teacher',1.0,-1.5,'worried','pull',-30)],[p('curt',-.25,-2.4,{shadow:false,k:0})],{sfx:[x('door-close',.4,.5)]}),
+v(101,CLW,{on:[.1,1.4,-1.8],h:2.7},[a('teacher',1.0,-1.5,'scared','pull',-30)],[p('curt',-.25,-2.4,{shadow:false,cl:.2})],{w:'curtains',dt:-.65}),
 v(102,CL,{on:[0,1.15,-.2],h:1.9},[a('teacher',.45,-.3,'scared','lean1',-30,{talk:[[0,1.2]]}),a('k15',-.5,.1,'curious','idle',24)],[],{draw:dim(.32)}),
 v(104,R,{on:[0,1.1,0],h:2.5},[a('k15',-.9,.2,'flat','up',26),a('postman',.6,0,'worried','hold',-24,{hold:'letter'})],[]),
 v(105,R,c('postman','medium',{yaw:-5}),[a('postman',.4,0,'scared','shoutP',-14,{talk:[[0,1.0]]})],[]),
@@ -57,7 +57,7 @@ v(106,'street',{on:[0,1.15,0],h:2.6},[a('baker',-1.35,0,'flat','cross',12),a('fi
 v(107,'street',{on:[0,1.1,0],h:2.4},[a('dad',-.7,.1,'proud','cheer',20),a('fishW',.4,0,'flat','cross',-26),a('vil',1.2,-.2,'flat','idle',-24)],[]),
 v(108,Y,{on:[0,1.05,0],h:2.1},[a('k15',-.5,.1,'worried','idle',24,{talk:[[0,.5],[1.3,2.6]]}),a('dad',.6,0,'calm','idle',-20)],[]),
 v(109,Y,c('dad','close',{yaw:4}),[a('dad',.6,0,'calm','idle',-10,{talk:[[0,.6]]})],[]),
-v(110,Y,{on:[0,1.05,0],h:1.9},[a('k15',-.42,.1,'curious','idle',30),a('dad',.5,.05,'flat','pull',-34)],[]),
+v(110,Y,{on:[0,1.05,0],h:1.9},[a('k15',-.42,.1,'curious','idle',30),a('dad',.27,.05,'flat','pull',-34)],[]),
 v(111,Y,c('dad','close',{yaw:-4}),[a('dad',.5,.05,'worried','idle',-14,{talk:[[0,.9],[1.15,3.0]]})],[],{draw:vig(.35)}),
 v(112,DARK,c('insp','close',{push:.1}),[a('insp',0,0,'flat','lean1',0)],[],{w:'stranger',dt:-.1,draw:vig(.6)}),
 v(112,Y,c('dad','ecu',{push:.06}),[a('dad',.5,.05,'worried','idle',-8,{talk:true})],[],{w:'laugh',dt:-.4,draw:vig(.35)}),

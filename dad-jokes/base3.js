@@ -122,7 +122,7 @@ export const props={...P1,...P2,
  wave:(o,t)=>{const c=ctx();c.fillStyle='#7cc4ee';c.strokeStyle=INK;c.lineWidth=12;c.beginPath();c.moveTo(-700,20);c.lineTo(-660,-60);c.quadraticCurveTo(100,-120+Math.sin(t*6)*10,260,-240);c.quadraticCurveTo(420,-260,400,-140);c.quadraticCurveTo(330,-190,330,-90);c.quadraticCurveTo(360,-10,430,20);c.closePath();c.fill();c.stroke();for(let i=0;i<4;i++)line([-560+i*180,-30,-440+i*180,-40],12,'#d6f0ff');for(let i=0;i<3;i++)oval(410+i*30,-200+Math.abs(Math.sin(t*7+i))*-50,14,18,...water,0,6);},
  tkF:o=>{poly([[-84,5],[-62,-31],[84,-31],[106,5]],'#fff2c4','#d9c58a');line([-36,-12,50,-12],6,'#5b5566');},
  shoesB:o=>{for(const s of[-1,1]){box(s*62-56,-70,112,70,30,'#3a3b45','#26272e');box(s*62-60,-16,120,18,6,'#26272e','#1b1c26');}},
- chairF:o=>at(0,0,1.45,()=>PROPS.chair({},0)),
+ chairF:o=>at(-190,-92,1.5,()=>PROPS.chair({},0)),
  cup2:(o,t)=>{HOLDS.cup({});for(const s of[-1,1])line([s*14,-76,s*14+10*Math.sin(t*3+s),-104,s*14-8*Math.sin(t*3+s),-136],6,'#c9c6d8');}};
 export const holds={...H1,...H2,
  eggS:(o,t)=>{line([-30,10,130,-14],26);line([-30,10,130,-14],13,'#c9d0dc');oval(160,-18,54,20,'#dfe5ee','#aab3c4');if(!o.no)egg(160,-16+Math.sin(t*13)*3,.8);},
