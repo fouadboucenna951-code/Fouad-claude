@@ -23,13 +23,13 @@ function tube(a,b,d,w0,w1,w2=w1){const m={x:2*b.x-(a.x+d.x)/2,y:2*b.y-(a.y+d.y)/
 export function ik(a,b,l1,l2,dir){const dx=b.x-a.x,dy=b.y-a.y,d=clamp(Math.hypot(dx,dy),20,l1+l2-.5),A=Math.atan2(dy,dx),g=Math.acos(clamp((l1*l1+d*d-l2*l2)/(2*l1*d),-1,1));return{x:a.x+Math.cos(A+dir*g)*l1,y:a.y+Math.sin(A+dir*g)*l1};}
 
 // ---------------------------------------------------------------- hands. rot = direction of the forearm; m mirrors thumb side
-const W=['#ffffff','#e6d7ea'];
-export function hand(kind,x,y,rot,m=1,s=.92){at(x,y,rot,()=>{const cap=(X,Y,l,w,r)=>at(X,Y,r,()=>box(0,-w/2,l,w,w/2,W[0],W[1],3,-4,6));
- if(kind=='open'){cap(4,-22,52,19,-.42);cap(14,-8,58,20,-.12);cap(14,8,56,20,.16);cap(6,22,48,18,.46);cap(-12,-20,48,20,-1.25);const p=new Path2D();p.ellipse(4,2,32,32,0,0,TAU);c.fillStyle=W[0];c.fill(p);c.strokeStyle=INK;c.lineWidth=6;c.beginPath();c.arc(4,2,32,1.0,5.0);c.stroke();}
- else if(kind=='point'){box(-30,-30,54,60,24,...W,4,-4,7);cap(8,-18,66,21,0);for(let i=0;i<3;i++)box(0,-8+i*14,30,17,8,...W,2,-3,6);box(-16,-42,40,19,9,...W,2,-3,6);}
- else if(kind=='peace'){cap(6,-14,66,20,-.25);cap(6,4,66,20,.18);box(-30,-28,54,58,24,...W,4,-4,7);box(0,6,28,17,8,...W,2,-3,6);box(-4,20,28,16,8,...W,2,-3,6);}
- else if(kind=='thumb'){box(-30,-28,54,58,24,...W,4,-4,7);cap(-6,-24,52,22,-1.5);for(let i=0;i<4;i++)box(0,-26+i*14,30,17,8,...W,2,-3,6);}
- else{box(-30,-31,54,62,24,...W,4,-4,7);for(let i=0;i<4;i++)box(-2,-34+i*16,34-Math.abs(i-1.4)*4,18,9,...W,2,-3,6);box(-22,-40,42,19,10,...W,2,-3,6);}
+const W=['#ffffff','#e6d7ea'];let HW=W; // HW = hand colour now (a character with glove:'dark' wears gloves)
+export function hand(kind,x,y,rot,m=1,s=.92){at(x,y,rot,()=>{const cap=(X,Y,l,w,r)=>at(X,Y,r,()=>box(0,-w/2,l,w,w/2,HW[0],HW[1],3,-4,6));
+ if(kind=='open'){cap(4,-22,52,19,-.42);cap(14,-8,58,20,-.12);cap(14,8,56,20,.16);cap(6,22,48,18,.46);cap(-12,-20,48,20,-1.25);const p=new Path2D();p.ellipse(4,2,32,32,0,0,TAU);c.fillStyle=HW[0];c.fill(p);c.strokeStyle=INK;c.lineWidth=6;c.beginPath();c.arc(4,2,32,1.0,5.0);c.stroke();}
+ else if(kind=='point'){box(-30,-30,54,60,24,...HW,4,-4,7);cap(8,-18,66,21,0);for(let i=0;i<3;i++)box(0,-8+i*14,30,17,8,...HW,2,-3,6);box(-16,-42,40,19,9,...HW,2,-3,6);}
+ else if(kind=='peace'){cap(6,-14,66,20,-.25);cap(6,4,66,20,.18);box(-30,-28,54,58,24,...HW,4,-4,7);box(0,6,28,17,8,...HW,2,-3,6);box(-4,20,28,16,8,...HW,2,-3,6);}
+ else if(kind=='thumb'){box(-30,-28,54,58,24,...HW,4,-4,7);cap(-6,-24,52,22,-1.5);for(let i=0;i<4;i++)box(0,-26+i*14,30,17,8,...HW,2,-3,6);}
+ else{box(-30,-31,54,62,24,...HW,4,-4,7);for(let i=0;i<4;i++)box(-2,-34+i*16,34-Math.abs(i-1.4)*4,18,9,...HW,2,-3,6);box(-22,-40,42,19,10,...HW,2,-3,6);}
  },s,s*m);}
 function arm(ch,sh,h,side,behind){const [col,colD]=PAL[ch.topC],dx=h.x-sh.x;let e1=ik(sh,h,104,104,1),e2=ik(sh,h,104,104,-1);const sc=e=>e.y+side*e.x*.75;const el=h.el||(sc(e1)>sc(e2)?e1:e2);
  const v=Math.atan2(h.y-el.y,h.x-el.x),wr={x:h.x-Math.cos(v)*32,y:h.y-Math.sin(v)*32},w=ch.top=='tee'?50:68;
@@ -38,7 +38,7 @@ function arm(ch,sh,h,side,behind){const [col,colD]=PAL[ch.topC],dx=h.x-sh.x;let 
  else{go(w+8,INK);go(w-8,colD);go(w-22,col,4,-5);
   if(ch.top=='plaid'){c.save();c.globalAlpha=.55;go(5,colD,-12,0);go(5,colD,12,0);c.restore();}
   at(wr.x,wr.y,v,()=>{const e=w*.4;box(-14,-e-4,26,2*e+8,8,col,colD,3,-4,7);if(ch.top=='jacket'){c.fillStyle='#f3bd32';c.fillRect(-27,-e+3,8,2*e-6);}else if(ch.top=='hoodie')for(let i=-1;i<2;i++)line([-6,i*e*.55,6,i*e*.55],3,colD);else if(ch.top=='suit')box(4,-e-1,12,2*e+2,5,...W,1,-2,5);});}
- hand(h.kind||'fist',h.x,h.y,h.r??v,h.m??(side>0?-1:1));}
+ HW=ch.glove?PAL[ch.glove]:W;hand(h.kind||'fist',h.x,h.y,h.r??v,h.m??(side>0?-1:1));HW=W;}
 
 // ---------------------------------------------------------------- head
 // expression = eyes(open 0 half-lid..1 wide) , brow [l,r] 0 flat 1 raised -1 angry -2 worried , mouth , extras
@@ -87,6 +87,9 @@ function hat(ch,yaw){const h=ch.hat;if(!h||h=='none')return;const s=Math.sin(yaw
    if(k>.2){const ex=s*R*.95;const g=new Path2D();for(const d of[-1,1]){g.moveTo(ex,-142);g.lineTo(ex+d*44*k,-146);g.lineTo(ex+d*36*k,-134);g.lineTo(ex+d*28*k,-126);g.lineTo(ex,-124);g.closePath();}c.fillStyle='#f3bd32';c.fill(g);c.strokeStyle='#8a5b12';c.lineWidth=3;c.stroke(g);oval(ex,-134,18*lerp(k,1,.3),19,'#f8cf4d','#f3bd32',0,4);}}}
  if(h=='straw'){oval(0,-88,R*1.42,34,'#f0cf7c','#cfa650');const p=new Path2D();p.moveTo(-86,-92);p.bezierCurveTo(-90,-190,90,-190,86,-92);p.quadraticCurveTo(0,-70,-86,-92);cel(p,'#f0cf7c','#cfa650',8,-8);c.save();c.clip(p);line([-90,-104,0,-84,90,-104],18,HC[0]);c.restore();}
  if(h=='beanie'){const p=new Path2D();p.moveTo(-R*.98,-52);p.bezierCurveTo(-R,-R*1.45,R,-R*1.45,R*.98,-52);p.quadraticCurveTo(0,-34,-R*.98,-52);cel(p,HC[0],HC[1],8,-9);box(-R*1.02,-76,R*2.04,34,14,HC[2],HC[1],4,-5);oval(0,-R*1.2,22,20,HC[2],HC[1]);}
+ if(h=='bowler'){oval(0,-92,R*1.24,28,HC[0],HC[1]);const p=new Path2D();p.moveTo(-104,-96);p.bezierCurveTo(-112,-232,112,-232,104,-96);p.quadraticCurveTo(0,-72,-104,-96);cel(p,HC[0],HC[1],8,-9);c.save();c.clip(p);line([-110,-110,0,-88,110,-110],20,PAL[ch.bandC||'purple'][0]);c.restore();}
+ if(h=='helmet'){const p=new Path2D();p.moveTo(-R*1.08,-46);p.bezierCurveTo(-R*1.12,-R*1.62,R*1.12,-R*1.62,R*1.08,-46);p.quadraticCurveTo(0,-66,-R*1.08,-46);cel(p,HC[0],HC[1],8,-9);for(const x of[-62,0,62])line([x+sh*.6,-R*1.2+Math.abs(x)*.3,x*1.12+sh*.6,-86],20,'#2b2c38');line([-R*.96,-40,-R*.6,96,-20,132],9,'#2b2c38');line([R*.96,-40,R*.6,96,20,132],9,'#2b2c38');}
+ if(h=='flowers'){for(let i=0;i<9;i++){const a=-Math.PI*(.12+i*.095),x=Math.cos(a)*(R+2),y=Math.sin(a)*(R+2);for(let q=0;q<5;q++)oval(x+Math.cos(q*1.257)*17,y+Math.sin(q*1.257)*17,12,12,'#fff','#ddd3e2',0,4);oval(x,y,11,11,'#f6c12f','#d1961a',0,4);}}
  if(h=='crown'){poly([[-84,-98],[-96,-190],[-46,-146],[0,-206],[46,-146],[96,-190],[84,-98]],'#f8cf4d','#d99f1e');for(const x of[-46,0,46])oval(x,-116,10,10,'#e4302f','#b3242c',0,4);}}
 
 // ---------------------------------------------------------------- legs
@@ -151,7 +154,7 @@ function torso(ch,Wd,b,back,sw){const[col,cD,cL]=PAL[ch.topC],t=new Path2D(),sx=
  if(ch.top=='hoodie'&&!back)for(const s of[-1,1]){const Q=sx*1.7+s*33*lerp(1,.75,b),k=sw*7;line([Q,-492,Q+k*.4,-440,Q+k,-410],15);line([Q,-492,Q+k*.4,-440,Q+k,-410],8,cL);line([Q+k,-404,Q+k,-392],13);line([Q+k,-404,Q+k,-393],6,cL);}}
 // st:{t,ph,gait,b(turn 0 front..1 side),back,pose,prev,mix,yaw,face,hold,lean,seat}
 export function person(ch,st){const{t=0,ph=0,gait='stand',b=0,back=false,pose='idle',prev,mix=1,face={},hold}=st,mv=gait=='walk'||gait=='run',sw=mv?Math.sin(ph*TAU):0;
- const br=mv?0:Math.sin(t*2.6)*3,bob=mv?Math.abs(sw)*(gait=='run'?-26:-13)+4:gait=='sit'?(st.seat??40):gait=='floor'?170:br*.3,hip=(gait=='floor'?-80:gait=='sit'?-250+(st.seat??40):-250+bob*.6),Wd=lerp(104,84,b);
+ const br=mv?0:Math.sin(t*2.6)*3,bob=mv?Math.abs(sw)*(gait=='run'?-26:-13)+4:gait=='sit'?(st.seat??40):gait=='floor'?170:br*.3,hip=(gait=='floor'?-80:gait=='sit'?-250+(st.seat??40):-250+bob*.6),Wd=lerp(104,84,b)*(ch.wide||1);
  legs(ch,{gait,ph,b},hip);
  const P=n=>{const f=POSE[n]||POSE.idle;const q=f(sw,t);return q;};const cur=P(pose),pv=prev?P(prev):null,hl=mixHand(pv?.l,cur.l,mix),hr=mixHand(pv?.r,cur.r,mix),lean=(st.lean||0)+(gait=='run'?9:mv&&b>.4?3:0);
  let hd=null;

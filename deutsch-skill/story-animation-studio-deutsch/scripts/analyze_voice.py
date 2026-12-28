@@ -28,8 +28,9 @@ txt=re.sub(r'(?m)^\s*#.*$','',txt);sents=[s.strip() for s in re.split(r'(?<=[.!?
 words=None
 try: # real word times when a local speech model is available
     from faster_whisper import WhisperModel
-    segs,_=WhisperModel('small',compute_type='int8').transcribe(f'{proj}/.v16.wav',word_timestamps=True,language='de');words=[[q.start,q.end,q.word.strip()] for s in segs for q in s.words]
-except Exception: pass
+    segs,_=WhisperModel('small',compute_type='int8').transcribe(x.astype(np.float32),word_timestamps=True,language='de');words=[[q.start,q.end,q.word.strip()] for s in segs for q in s.words]
+except ImportError: pass
+except Exception as e: print('speech model failed:',e)
 norm=lambda s:re.sub(r'[^a-zäöüß0-9]','',s.lower())
 def syl(s): return sum(max(1,len(re.findall(r'[aeiouyäöüé]+',t))) for t in re.findall(r"[a-zäöüßé']+|\d",s.lower()))+.6*len(re.findall(r'[,;:—-]',s))+.8
 out=[]
