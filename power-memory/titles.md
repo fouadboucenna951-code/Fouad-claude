@@ -13,10 +13,22 @@
 
 # Description
 
-You come last in the egg race, so you put your only coin in the old wish machine. On Monday you can fly. On Tuesday you're invisible. By Friday there's a woman crying in your kitchen, and you've never seen her before.
+What if you got a new superpower every day, but each one erased a memory? You can fly by Monday. By Friday, you won't know who is crying in your kitchen.
 
-An animated story about seven powers, one blue notebook, and some very burnt toast.
+This animated what if story asks what superpowers would really cost you. You'll try flying, invisibility, super strength and talking to animals. If you've ever wondered what would happen if you woke up with superpowers, or you love an emotional animated story about a mom, stay for the ending.
 
-Which power would you keep, and what would you give up for it?
+0:00 The Wish Machine
+0:50 Flying Power
+1:49 Invisibility Power
+2:54 Super Strength
+4:06 Talking to Animals
+5:11 Super Hearing
+6:48 The Dam Cracks
+8:38 Giant Power
+9:51 Life Without Powers
+12:01 The Last Ticket
 
-#whatif #animation #story
+Which power would you keep, and which memory would you never trade? Tell me in the comments.
+Like this video if the burnt toast got you, and subscribe for your next what if story.
+
+#whatif #superpowers #animatedstory
