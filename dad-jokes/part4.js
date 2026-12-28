@@ -91,5 +91,5 @@ v(282,VT,{on:[.2,1.7,-1],h:4.4,push:.08},[],[p('rackP',-3,-1,{fall:-2,deg:.45}),
 v(283,VT,{on:[0,.8,-.4],h:2.4,shake:1.2,shakeFor:.6},[],[p('rackP',-2.6,-1,{fall:-2,deg:1.571}),p('shards',0,.2),p('lights',0,.1,{shadow:false,pre:.75,n:44,h:1500})],{fx:[{name:'impact',x:.5,y:.55,t:0,s:1.6},{name:'dust',t:.1,y:.8}],sfx:[x('window-break',.7,0,2.2)]}),
 v(284,VT,{on:[0,1.05,0],h:2.1,push:.08},[a('youH',-.45,0,'happy','cheeks',14,{pitch:-.15}),a('dad',.55,-.1,'proud','hips',-14)],[p('lights',0,.3,{shadow:false,pre:.9,n:26,w:1900})],{draw:vig(.25)}),
 v(285,VT,{on:[0,1.6,-.6],h:4.0,to:{on:[0,2.6,-.6],h:4.0}},[a('youH',-.6,.2,'shock','idle',160),a('dad',.4,.1,'shock','idle',200)],[p('rackP',-4.4,-1,{fall:-2,deg:1.571}),p('rackP',.6,-1.1,{fall:-2,deg:1.571}),p('lights',0,.1,{shadow:false,pre:1,n:110,w:3600,h:1500})]),
-v(285,GOLD,{on:[0,2.2,0],h:3.4},[],[p('lights',0,0,{shadow:false,pre:1.2,n:170,w:2900,h:2700})],{w:'bubbles',dt:-1.3}),
+v(285,GOLD,{on:[0,2.2,0],h:3.4},[],[p('lights',0,0,{shadow:false,pre:2.3,n:120,w:2900,h:2700}),p('lights',.1,0,{shadow:false,pre:1.8,n:120,w:2900,h:2700})],{w:'bubbles',dt:-1.3}),
 ]

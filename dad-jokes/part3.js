@@ -58,7 +58,7 @@ v(180,ME,{on:[-.2,.85,0],h:2.4},[],[HE({gap:1,shake:1.15}),{name:'chicken',path:
 v(180,ME,{on:[0,.75,-1],h:2.1,push:.1},[],[HE({gap:1})],{w:'come',dt:-.5}),
 v(181,ME,c('youH','close',{push:.08}),[a('youH',0,.1,'flat','idle',0)],[HE()]),
 v(182,ME,{on:[.1,1.0,-.3],h:2.3},[walk('youH',[[0,-1.3,.2],[1.6,.1,-.5]],'angry')],[HE({gap:1,shake:.5})],{sfx:[x('footsteps-leaves',.6,.2,1.4)]}),
-v(183,{name:'gyard',seed:2},{on:[0,1.35,0],h:3.6},[a('youH',0,.6,'flat','idle',180)],[GW()]),
+v(183,{name:'gyard',seed:2},{on:[0,1.35,0],h:3.6,push:.1},[a('youH',0,.6,'flat','idle',180)],[GW()]),
 v(184,{name:'gyard',seed:2},{on:[0,1.1,-3],h:2.0},[a('youH',.5,-3.4,'worried','push',-150)],[GW()]),
 v(184,{name:'gyard',seed:2},{on:[0,1.6,-4],h:3.6,to:{on:[0,9.0,-4],h:3.6},ease:'io',dur:3.0},[a('youH',0,-3.4,'flat','idle',180,{pitch:-.3})],[GW()],{w:'goes',dt:-.3}),
 v(185,{name:'gyard',seed:2},{on:[0,1.1,-3],h:2.5},[a('youH',0,-3.2,'worried','shrug',0)],[GW()]),
@@ -95,7 +95,7 @@ v(206,OF,{on:[0,1.0,-.8],h:3.3,push:.12},[a('youH',-2.0,.4,'curious','idle',34)]
 v(207,OF,{on:[.2,1.4,-1],h:2.7},[walk('g1',[[0,-1.0,-1.1],[1.3,.2,-1.1]],'flat',{y:.95,noShadow:true,path:[[0,-1.1,-1.1,.95],[1.3,.2,-1.1,.95]]})],[p('stairD',.2,-1,{shadow:false,y:.9})]),
 v(208,OF,{on:[.2,1.0,-.9],h:2.3},[],[p('stairD',.2,-1,{shadow:false,y:.9,flat:.4})],{sfx:[x('door-slam',.45,.35,.4)]}),
 v(209,OF,{on:[.2,.9,-.8],h:2.9},[{id:'g1',path:[[0,.2,-.95,.8],[.4,.2,-.95,.7],[1.5,.2,-.95,-1.4]],ease:'in',gait:'stand',face:'shock',pose:'cheer',yaw:0,noShadow:true,scale:.8}],[p('stairD',.2,-1,{shadow:false,y:.9,flat:0}),p('tblG',-9,-9)]),
-v(209,OF,{on:[-.2,1.1,-.6],h:2.6},[a('youH',-1.2,-.2,'worried','idle',30,{do:[[0,'idle','worried',30],[1.6,'idle','shock',30]]})],[p('stairD',1.1,-1.2,{shadow:false,y:.9,flat:0,scale:.8})],{w:'and',dt:-.1,sfx:[x('door-bang',.3,1.75,.5)]}),
+v(209,OF,{on:[-.2,1.1,-.6],h:2.6,push:.08},[a('youH',-1.2,-.2,'worried','idle',30,{do:[[0,'idle','worried',30],[1.6,'idle','shock',30]]})],[p('stairD',1.1,-1.2,{shadow:false,y:.9,flat:0,scale:.8})],{w:'and',dt:-.1,sfx:[x('door-bang',.3,1.75,.5)]}),
 v(210,OF,c('youH','ecu',{push:.08}),[a('youH',0,.1,'flat','idle',0)],[]),
 v(211,OF,{on:[0,1.1,-1],h:2.7},[a('youH',0,-1.5,'flat','idle',0)],[p('lift',0,-1.9,{shadow:false,k:1})]),
 ]

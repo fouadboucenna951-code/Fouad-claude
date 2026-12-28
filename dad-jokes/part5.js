@@ -92,7 +92,7 @@ v(350,HILL,{on:[0,1.2,.1],h:1.1,push:.06},[a('mum',0,.1,'flat','idle',0,{talk:[[
 v(350,HILL,{on:[0,1.05,0],h:1.9},[a('mum',0,.1,'flat','give',0,{hold:'wheelH',talk:[[0,1.5]]})],[p('seaw',0,.14,{y:1.36,shadow:false})],{...N,w:'was',dt:-.3}),
 v(351,KT,c('dad','close',{push:.06}),[a('dad',.3,0,'laugh','idle',0,{do:[[0,'idle','shock',0],[.35,'idle','laugh',0]]})],[],{...N,sfx:[x('laugh-man',.45,.3,2)]}),
 v(352,KT,{on:[-.2,1.1,0],h:2.1},[a('you',-.9,.1,'shock','cheeks',28),a('dad',.5,0,'laugh','cheer',-6)],[],N),
-v(353,KT,{on:[.2,1.05,0],h:2.2},[a('dad',.45,-.05,'laugh','tableH',-10,{lean:-12})],TB(BW(-.5)),{...N,shake:.2,shakeFor:3}),
+v(353,KT,{on:[.2,1.05,0],h:2.2,push:.1},[a('dad',.45,-.05,'laugh','tableH',-10,{do:Array.from({length:10},(_,i)=>[i*.3,'tableH','laugh',-10,i%2?-15:-7])})],TB(BW(-.5)),{...N,shake:.2,shakeFor:3}),
 v(353,KT,{on:[0,1.1,0],h:2.0},[a('mum',0,.1,'laugh','cheeks',10)],[p('seaw',0,.14,{y:1.36,shadow:false})],{...N,w:"she's",dt:-.15,sfx:[x('laugh-woman',.4,0,2)]}),
 v(353,KT,c('dad','close',{yaw:-4}),[a('dad',.45,-.05,'cry','eat',-10,{hold:'hank',do:[[0,'eat','laugh',-10],[.6,'eat','cry',-10]]})],[],{...N,w:"he's",dt:-.15}),
 v(353,KT,{on:[0,1.05,0],h:2.0,push:.06},[a('dad',.52,-.1,'cry','pull',-34),a('mum',-.52,-.1,'laugh','push',34),a('you',0,.15,'happy','idle',0)],[],{...N,w:'somewhere',dt:-.9}),
