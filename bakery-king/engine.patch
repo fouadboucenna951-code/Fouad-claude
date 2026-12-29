@@ -1,0 +1,23 @@
+--- rig.orig.js	2026-12-28 23:39:55.942284996 +0000
++++ rig.js	2026-12-28 23:39:55.952278990 +0000
+@@ -77,9 +77,10 @@
+  if(ch.hair=='spiky')for(const[a,b,r]of[[-34,-R-2,-.5],[0,-R-8,0],[32,-R-3,.45]])at(a-Math.sin(yaw*D)*14,b,r,()=>{const p=new Path2D();p.moveTo(-26,14);p.quadraticCurveTo(-16,-24,10,-28);p.quadraticCurveTo(8,-6,24,14);p.closePath();cel(p,HC[0],HC[1],3,-3,6);});
+  if(ch.glasses&&!back)for(const s of[-1,1]){const a=yaw+s*21;if(Math.abs(a)>74)continue;const X=px(a),w=lerp(1,kk(a),.7);c.fillStyle='rgba(255,255,255,.16)';c.strokeStyle='#7a5324';c.lineWidth=7;c.beginPath();c.ellipse(X,4+oy,43*w,43,0,0,TAU);c.fill();c.stroke();line([X+s*43*w,oy-4,px(clamp(yaw+s*66,-84,84)),oy-14],6,'#7a5324');if(s<0&&Math.abs(yaw+21)<74)line([X+43*w,oy,px(yaw+21)-43*lerp(1,kk(yaw+21),.7),oy],6,'#7a5324');}
+  if(ch.shades&&!back)for(const s of[-1,1]){const a=yaw+s*21;if(Math.abs(a)>74)continue;const X=px(a),w=lerp(1,kk(a),.7);box(X-44*w,-20+oy,88*w,46,16,'#23232d','#111118',4,-6,6);line([X+s*40*w,oy-8,px(clamp(yaw+s*66,-84,84)),oy-14],8);}
++ if(ch.mark&&!back)ch.mark({yaw,oy,px,R,talk,D});
+  if(f.sweat){const q=(f.t*.8)%1;c.globalAlpha=1-q*.6;const X=-sgn*R*.62,Y=-R*.5+q*46;const p=new Path2D();p.moveTo(X,Y-20);p.quadraticCurveTo(X+15,Y+4,X,Y+12);p.quadraticCurveTo(X-15,Y+4,X,Y-20);cel(p,'#a9defa','#6fb6e4',2,-2,5);c.globalAlpha=1;}
+  hat(ch,yaw);});}
+-function hat(ch,yaw){const h=ch.hat;if(!h||h=='none')return;const s=Math.sin(yaw*D),k=Math.cos(yaw*D),sh=s*26,HC=PAL[ch.hatC||'red'];
++function hat(ch,yaw){const h=ch.hat;if(!h||h=='none')return;const s=Math.sin(yaw*D),k=Math.cos(yaw*D),sh=s*26,HC=PAL[ch.hatC||'red'];if(typeof h=='function')return h({s,k,sh,R,yaw});
+  if(h=='postcap'||h=='cap'){const vx=s*R*.82,vw=lerp(74,118,Math.abs(k)),v=new Path2D();v.moveTo(vx-vw,-86);v.quadraticCurveTo(vx,-62,vx+vw,-86);v.quadraticCurveTo(vx+vw*(1+.16*s),-52+Math.abs(s)*4,vx+vw*.7*(1+.35*s),-46);v.quadraticCurveTo(vx,-34-10*Math.abs(s),vx-vw*.72*(1-.3*s),-52);v.closePath();
+   const p=new Path2D();p.moveTo(-R*.92,-78);if(h=='postcap'){p.bezierCurveTo(-R*1.22+sh*.2,-112,-R*1.1+sh,-150,-R*.6+sh,-172);p.bezierCurveTo(-30+sh,-196,50+sh,-196,R*.62+sh,-170);p.bezierCurveTo(R*1.12+sh,-146,R*1.2+sh*.2,-110,R*.92,-78);}else p.bezierCurveTo(-R*.9,-R*1.35,R*.9,-R*1.35,R*.92,-78);p.quadraticCurveTo(0,-52,-R*.92,-78);p.closePath();
+   if(k>-.2)cel(v,h=='cap'?HC[1]:'#262c40','#171b2b',4,-8,7);cel(p,HC[0],HC[1],8,-9);
+@@ -163,7 +164,7 @@
+  else if(farFirst&&!hr.front&&Math.abs(hr.x-hl.x)>40&&pose!='carry'&&pose!='push'&&!hold)A(1);
+  const[col,cD]=PAL[ch.topC];
+  if(ch.top=='hoodie'&&!back){const p=new Path2D();p.moveTo(-Wd-6,-470);p.bezierCurveTo(-Wd-52-b*26,-520,-Wd-26-b*22,-566,-Wd+30,-560);p.lineTo(Wd-26,-560);p.bezierCurveTo(Wd+26-b*30,-566,Wd+34-b*34,-520,Wd-4,-478);p.closePath();cel(p,col,cD,8,-6);}
+- torso(ch,Wd,b,back,sw);
++ torso(ch,Wd,b,back,sw);if(ch.over)ch.over({Wd,b,back,t});
+  const drawnR=farFirst&&!hr.front&&(back||(Math.abs(hr.x-hl.x)>40&&pose!='carry'&&pose!='push'&&!hold));
+  if(back){if(!farFirst&&!hr.front)A(1);}
+  else{ if(hold&&hold.name&&(pose=='shoulder'||pose=='carry')){holdItem(hold,pose=='shoulder'?hl:{x:(hl.x+hr.x)/2,y:hl.y-26,r:0},t);}
